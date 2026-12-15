@@ -11,17 +11,16 @@ global sections, see [SHGH36.lean](SHGH36.lean).
 ## The theorem
 
 Fix $n \ge 36$. Outside a countable union of proper multihomogeneous
-equation loci, every ordered tuple of points $P_1,\ldots,P_n$ is
-pairwise distinct and satisfies
+equation loci, the points of every ordered tuple $(P_1,\ldots,P_n)$
+are pairwise distinct and satisfy
 
-$$
-\dim_{\mathbb C}\left(\bigcap_{i=1}^{n} I(P_i)^m\right)_d
-=
-\max\left\{0,\binom{d+2}{2}-n\binom{m+1}{2}\right\}.
-$$
+```math
+\dim_{\mathbb{C}}\left(\bigcap_{i=1}^{n} I(P_i)^m\right)_d
+= \max\left\{0,\binom{d+2}{2}-n\binom{m+1}{2}\right\}.
+```
 
 Here $I(P_i)$ is the homogeneous ideal of the point $P_i$. The left
-side is the vector-space dimension of degree-$d$ forms vanishing to
+side is the vector-space dimension of forms of degree $d$ vanishing to
 order at least $m$ at each point. The proof establishes that the
 complement is nonempty and that **one exceptional set works for all
 degrees and common multiplicities** $d,m \ge 0$.
