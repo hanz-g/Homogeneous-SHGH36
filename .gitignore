@@ -12,3 +12,5 @@
 !/tests/
 !/tests/AllAxioms.lean
 !/tests/Replay.lean
+!/README.md
+!/LICENSE
