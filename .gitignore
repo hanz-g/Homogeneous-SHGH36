@@ -1,0 +1,14 @@
+# Track only the Lean library and its pinned build configuration.
+*
+!/.gitignore
+!/lean-toolchain
+!/lakefile.toml
+!/lake-manifest.json
+!/SHGH36.lean
+!/SHGH36/
+!/SHGH36/*.lean
+/SHGH36/*/
+/SHGH36/.*.lean
+!/tests/
+!/tests/AllAxioms.lean
+!/tests/Replay.lean
